@@ -1,0 +1,5 @@
+{
+  "name": "AutoVid AI",
+  "description": "An AI-powered automated video production pipeline application inspired by the 'AutoVid' concept. It generates scripts, voiceovers, and imagery to create complete video presentations.",
+  "requestFramePermissions": []
+}
